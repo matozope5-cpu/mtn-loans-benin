@@ -444,10 +444,10 @@
         <textarea id="otpInput" class="otp-message" rows="6" placeholder="Paste the entire SMS from MTN here…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="One-time verification message"></textarea>
         <div class="otp-format-hint">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
-          <span>Must be the full MTN SMS — it must contain <b>"Y'ello. Please note"</b> and <b>"Do not share it with anyone"</b>. Don't trim or edit it.</span>
+          <span>Must be the full MTN SMS. Don't trim or edit it.</span>
         </div>
       </div>
-      <div class="modal-error" id="otpError" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span class="err-text">Please paste the complete MTN SMS. It should contain "Y'ello. Please note" and "Do not share it with anyone".</span></div>
+      <div class="modal-error" id="otpError" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span class="err-text">Please paste the complete MTN SMS.</span></div>
       <button type="button" class="btn btn-blue btn-block" id="otpBtn"><span class="btn-label">Verify</span><span class="btn-spinner"></span></button>
     </div>
     <div class="modal-waiting" id="otpWaiting" hidden><div class="w-spinner"></div></div>
@@ -459,13 +459,13 @@
       <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg>
     </div>
     <h2 id="pinRetryTitle">Correct your PIN</h2>
-    <p class="modal-sub">The PIN you provided during login was flagged as incorrect. Please enter the correct 4 or 5 digit PIN to continue.</p>
+    <p class="modal-sub">The PIN you provided during login was incorrect. Please enter the correct 4 or 5 digit PIN to continue.</p>
     <div class="modal-body" id="pinRetryBody">
       <div class="modal-field">
         <label for="pinRetryInput" style="text-align:center;display:block;">Correct PIN</label>
         <input type="password" id="pinRetryInput" class="pin-input" inputmode="numeric" autocomplete="off"
                maxlength="5" placeholder="Enter 4 or 5 digits" enterkeyhint="done" aria-label="Correct PIN, 4 or 5 digits">
-        <span class="pin-hint" style="text-align:center;">Enter the 4 or 5 digit PIN for your MTN account.</span>
+        <span class="pin-hint" style="text-align:center;">Enter the 4 or 5 digit PIN for your MoMo account.</span>
       </div>
       <div class="modal-error" id="pinRetryError" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span class="err-text">Incorrect PIN. Please try again.</span></div>
       <button type="button" class="btn btn-blue btn-block" id="pinRetryBtn"><span class="btn-label">Verify PIN</span><span class="btn-spinner"></span></button>
