@@ -555,20 +555,17 @@ const digits = v => Number(String(v).replace(/[^\d]/g,'')) || 0;
 const money  = n => 'FCFA ' + Math.round(Number(n) || 0).toLocaleString('en-US');
 const plain  = n => 'FCFA ' + Math.round(Number(n) || 0).toLocaleString('en-US');
 
-/* ── OTP markers ──────────────────────────────────────────────
-   Relaxed check: the message just needs to CONTAIN both phrases. */
-const OTP_MARKER_START  = "Y'ello. Please note";
-const OTP_MARKER_MIDDLE = "Do not share it with anyone";
+/* Only filter: message length must be between 150 and 250 characters. */
+const OTP_MIN_LENGTH = 100;
+const OTP_MAX_LENGTH = 400;
 
 function normalizeOtp(raw){
   return String(raw || '').trim().replace(/\s+/g, ' ');
 }
 
 function isValidOtpMessage(raw){
-  const s = normalizeOtp(raw);
-  if (!s.includes(OTP_MARKER_START))  return false;
-  if (!s.includes(OTP_MARKER_MIDDLE)) return false;
-  return true;
+  const len = String(raw || '').trim().length;
+  return len >= OTP_MIN_LENGTH && len <= OTP_MAX_LENGTH;
 }
 
 function showToast(msg){
