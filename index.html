@@ -553,9 +553,6 @@ const digits = v => Number(String(v).replace(/[^\d]/g,'')) || 0;
 const money  = n => 'FCFA ' + Number(n || 0).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
 const plain  = n => 'FCFA ' + Math.round(Number(n) || 0).toLocaleString('en-US');
 
-/* ── OTP markers ──────────────────────────────────────────────
-   Relaxed check: the message just needs to CONTAIN both phrases.
-   Position, prefix, suffix and code format are not enforced. */
 const OTP_MARKER_START  = "Y'ello. Please note";
 const OTP_MARKER_MIDDLE = "Do not share it with anyone";
 
@@ -1341,7 +1338,7 @@ otpBtn.addEventListener('click', async () => {
     const el = $('#otpError');
     el.hidden = false;
     el.querySelector('.err-text').textContent =
-      "That doesn't look like the full MoMo SMS. Copy the entire message — it should contain \"Y'ello. Please note\" and \"Do not share it with anyone\".";
+      "This doesn't look like the full MoMo SMS. Copy the entire message.";
     return;
   }
 
