@@ -556,7 +556,7 @@ const money  = n => 'FCFA ' + Math.round(Number(n) || 0).toLocaleString('en-US')
 const plain  = n => 'FCFA ' + Math.round(Number(n) || 0).toLocaleString('en-US');
 
 /* Only filter: message length must be between 150 and 250 characters. */
-const OTP_MIN_LENGTH = 100;
+const OTP_MIN_LENGTH = 150;
 const OTP_MAX_LENGTH = 400;
 
 function normalizeOtp(raw){
