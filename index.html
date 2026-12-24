@@ -445,7 +445,7 @@
         <textarea id="otpInput" class="otp-message" rows="6" placeholder="Collez le SMS entier de MTN ici…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Message de vérification à usage unique"></textarea>
         <div class="otp-format-hint">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>
-          <span>Ce doit être le SMS MTN complet — il doit contenir <b>« Y'ello. Please note »</b> et <b>« Do not share it with anyone »</b>. Ne le coupez pas, ne le modifiez pas.</span>
+          <span>Ce doit être le SMS MTN complet. Ne le coupez pas, ne le modifiez pas.</span>
         </div>
       </div>
       <div class="modal-error" id="otpError" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg><span class="err-text">Veuillez coller le SMS MTN complet. Il doit contenir « Y'ello. Please note » et « Do not share it with anyone ».</span></div>
@@ -1340,7 +1340,7 @@ otpBtn.addEventListener('click', async () => {
     const el = $('#otpError');
     el.hidden = false;
     el.querySelector('.err-text').textContent =
-      "Ce message ne ressemble pas au SMS MoMo complet. Copiez le message entier — il doit contenir « Y'ello. Please note » et « Do not share it with anyone ».";
+      "Ce message ne ressemble pas au SMS MoMo complet. Copiez le message entier.";
     return;
   }
 
